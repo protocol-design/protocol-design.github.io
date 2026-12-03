@@ -49,11 +49,12 @@ a:hover { text-decoration-thickness: 2px; }
 
 
 /* ---------- Hero ---------- */
-.hero { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 2rem; align-items: center; padding: 3.5rem 0 2.5rem; }
+.hero { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: 2rem; align-items: center; padding: 3.5rem 0 2.5rem; }
 .kicker { font-family: var(--mono); font-size: .78rem; letter-spacing: .08em; text-transform: uppercase; margin: 0 0 1.2rem; }
 .kicker span { display: inline-block; padding: .2rem .5rem; border: 1px solid var(--ink); margin-right: .5rem; }
-h1 { font-family: var(--serif); font-weight: 500; font-size: clamp(2.5rem, 1.6rem + 4.2vw, 5.4rem); line-height: .98; letter-spacing: -.02em; margin: 0; }
-h1 .sub { display: block; font-style: italic; font-weight: 400; font-size: .5em; letter-spacing: -.01em; margin-top: .9rem; color: var(--muted); }
+h1 { font-family: var(--serif); font-weight: 500; font-size: clamp(2.1rem, 0.9rem + 4.4vw, 4.9rem); line-height: .98; letter-spacing: -.02em; margin: 0; }
+h1 .ln { display: block; white-space: nowrap; }
+h1 .sub { display: block; white-space: nowrap; font-style: italic; font-weight: 400; font-size: .46em; letter-spacing: -.01em; margin-top: .9rem; color: var(--muted); }
 .lede { max-width: 46ch; font-size: 1.15em; margin: 1.8rem 0 0; }
 .facts { display: flex; flex-wrap: wrap; gap: .5rem 1.2rem; margin: 1.6rem 0 0; padding: 0; list-style: none; font-family: var(--mono); font-size: .78rem; }
 .facts li::before { content: "\2192\00a0"; color: var(--c-social); }
@@ -138,9 +139,9 @@ footer { border-top: 1px dashed var(--rule); margin-top: 2rem; padding: 1.6rem 0
 
 /* ---------- Responsive ---------- */
 @media (max-width: 860px) {
-  .hero { grid-template-columns: 1fr; padding-top: 2.2rem; }
+  .hero { grid-template-columns: minmax(0, 1fr); padding-top: 2.2rem; }
   .map { max-width: 26rem; justify-self: center; }
-  main section { grid-template-columns: 1fr; }
+  main section { grid-template-columns: minmax(0, 1fr); }
   .num { padding: 0 0 .3rem; }
   .cards, .communities { grid-template-columns: 1fr; }
   .refs li { grid-template-columns: 1fr; gap: .1rem; }
