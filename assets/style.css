@@ -47,14 +47,6 @@ a:hover { text-decoration-thickness: 2px; }
 
 .wrap { width: min(100% - 2.5rem, 74rem); margin-inline: auto; }
 
-/* ---------- Memo header ---------- */
-.memo {
-  display: flex; justify-content: space-between; gap: 2rem; flex-wrap: wrap;
-  font-family: var(--mono); font-size: .74rem; line-height: 1.7; color: var(--muted);
-  padding-top: 2.2rem; border-bottom: 1px dashed var(--rule); padding-bottom: 1rem;
-}
-.memo p { margin: 0; }
-.memo .right { text-align: right; }
 
 /* ---------- Hero ---------- */
 .hero { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 2rem; align-items: center; padding: 3.5rem 0 2.5rem; }
@@ -152,7 +144,6 @@ footer { border-top: 1px dashed var(--rule); margin-top: 2rem; padding: 1.6rem 0
   .num { padding: 0 0 .3rem; }
   .cards, .communities { grid-template-columns: 1fr; }
   .refs li { grid-template-columns: 1fr; gap: .1rem; }
-  .memo .right { text-align: left; }
   .timeline span.hide-sm { display: none; }
 }
 
